@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-15)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`e5b9779`](https://github.com/stdlib-js/stdlib/commit/e5b9779f8b8d57170619d3f53848082991f75137) - **refactor:** use `constants/float64/nan` in `stats/base/dists/logistic/mode` [(#17485)](https://github.com/stdlib-js/stdlib/pull/17485) _(by naman goyal)_
 -   [`655c38b`](https://github.com/stdlib-js/stdlib/commit/655c38b2c03def3ad4be68dd0e31fff328bb79b7) - **test:** migrate `stats/base/dists/logistic/mode` to ULP-based assertions [(#15597)](https://github.com/stdlib-js/stdlib/pull/15597) _(by Athan Reines)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`f25221d`](https://github.com/stdlib-js/stdlib/commit/f25221d5fcb5e84cb0ad4951db6f08f254c12d15) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -32,11 +33,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
 -   Shubham
+-   naman goyal
 
 </section>
 
